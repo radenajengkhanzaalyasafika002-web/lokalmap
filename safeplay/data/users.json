@@ -1,0 +1,9 @@
+[
+  {
+    "username": "demo_user",
+    "displayName": "Demo Lokal",
+    "salt": "bf952b59f5c1adce0b990ffda65f6cb3",
+    "passwordHash": "60209bcbdd3e8b6c58b5e3adb7276c833abc2d8c7e9760bb9a35ace14256964af067ec542432bb652f0b68b0d83ee3e7fa9aaa5c3a3f7f377535ad41e6a4708b",
+    "createdAt": "2026-12-09T15:31:43.089Z"
+  }
+]
